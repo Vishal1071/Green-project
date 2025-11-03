@@ -1,0 +1,515 @@
+/* Make dropdown open on hover */
+.dropdown:hover>.dropdown-menu {
+  display: block;
+  margin-top: 0;
+  /* Optional: removes slight upward gap */
+}
+
+body {
+  background-color: #f9fcf9;
+  overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+section{
+  display: block;
+}
+/* Show submenu on hover */
+.dropdown-submenu {
+  position: relative;
+}
+
+
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  right: 100%;
+  margin-top: -6px;
+  display: none;
+  position: absolute;
+}
+
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  padding: 20px;
+}
+
+.top {
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+li.nav-item {
+  padding: 6px;
+}
+
+.navbar-nav .nav-link {
+  transition: all 0.4s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #2dc997;
+}
+
+.section {
+  height: 100vh;
+  background-color: #d39c9c;
+  width: 100%;
+  float: left;
+}
+
+.carousel-item img {
+  height: 80vh;
+}
+
+.carousel-caption.d-none.d-md-block {
+  margin-bottom: 4rem;
+}
+
+button.btn.btn-outline-success {
+  height: 40px;
+  width: 8rem;
+  border-radius: 31px;
+  background-color: #5cb874;
+  color: #fff;
+}
+
+button.btn.btn-outline-success:hover {
+  background-color: #25a447;
+}
+
+/* .green-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 255, 128, 0.498); /* green with transparency */
+/* z-index: 1;
+}  
+ .carousel-caption {
+  z-index: 2; /* Make sure text is above the overlay */
+/*}  */
+
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.container-cards {
+  background-color: #9dff6c1c;
+  height: 45vh;
+}
+
+.card-data {
+  margin-top: 4rem;
+  transition: all 0.5s ease;
+}
+
+.card-iconx i {
+  font-size: 2rem;
+  color: #5cb874;
+}
+
+.card-data h4 {
+  margin-top: 1rem;
+  transition: all 0.7s ease;
+}
+
+.card-data p {
+  margin-top: 1rem;
+  font-size: small;
+}
+
+.card-data:hover {
+  transform: translateY(-10px);
+  cursor: pointer;
+}
+
+.card-data:hover.card-data h4 {
+  color: #5cb874;
+}
+
+.line {
+  width: 120px;
+  position: relative;
+  left: 95.4vh;
+
+}
+
+.icon-text {
+  display: flex;
+}
+
+.icon-text i {
+  color: #5cb874;
+  margin-right: 10px;
+  position: relative;
+  top: 6px;
+}
+
+.video {
+  position: absolute;
+
+}
+
+.video i {
+  font-size: 1.3rem;
+  color: #fff;
+  position: relative;
+  top: 11rem;
+  left: 15.5rem;
+  background-color: #5cb874;
+  border-radius: 50%;
+  padding: 1.5rem;
+  height: 65px;
+}
+
+.about-all-card {
+  margin-top: 4rem;
+}
+
+.about-card {
+  border: 1px solid rgba(0, 0, 0, 0.066);
+  padding: 1.7rem;
+}
+
+.about-card h5 {
+  color: #5cb874;
+}
+
+.about-card h4 {
+  color: rgba(0, 0, 0, 0.667);
+}
+
+.about-card p {
+  font-size: small;
+  color: rgba(0, 0, 0, 0.459);
+}
+
+.client {
+  height: 30vh;
+  margin-top: 4rem;
+  background-color: #37ff0017;
+  width: 100%;
+}
+
+.all-clients {
+  display: flex;
+  justify-content: center;
+  padding: 3.5rem;
+}
+
+.client-img img {
+  width: 20vh;
+  margin-left: 2rem;
+}
+
+.dot-icon i {
+  color: #00000000;
+  background-color: #0000008b;
+  border-radius: 50%;
+  position: relative;
+  bottom: 2rem;
+  left: 37rem;
+  font-size: 10px;
+}
+
+.card {
+  height: 45vh;
+  width: 62vh;
+  margin-bottom: 10px;
+  justify-content: center;
+  border: none;
+  background-color: #ffffff;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.114);
+  transition: all 0.4s ease;
+  padding: 20px;
+}
+
+.card:hover {
+  cursor: pointer;
+  transform: scale(1.06);
+}
+
+.card-icon i {
+  font-size: 2rem;
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  left: 43%;
+}
+
+.call-to-action {
+  background-color: #5cb874;
+  color: #ffffff;
+  height: 38vh;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.Act-btn {
+  color: #ffffff;
+  border: 1px solid white;
+  background: none;
+  padding: 7px 30px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.Act-btn:hover {
+  border-color: #5cb874;
+}
+
+.portfolio-tital {
+  margin-top: 2rem;
+}
+
+.nav {
+  cursor: pointer;
+}
+
+.nav-pills .nav-.active {
+  color: #008c25;
+}
+
+.nav-pills .nav-:hover {
+  color: rgba(0, 128, 0, 0.379);
+}
+
+.nav-item .p {
+  font-weight: bold;
+}
+
+.portfolio-card {
+  background-color: #fff;
+  width: 60vh;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.portfolio-img{
+  transition: all 0.4s ease;
+}
+
+.portfolio-img img {
+  width: 60vh;
+  position: relative;
+  right: 12px;
+}
+
+.portfolio-img:hover {
+  transform: scale(1.09);
+}
+
+.portfolio-info {
+  height: 12vh;
+}
+
+.portfolio-info h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 16px;
+}
+
+.portfolio-info p {
+  font-size: small;
+  color: rgba(0, 0, 0, 0.354);
+}
+.tab-content {
+  position: relative; 
+}
+
+.tab-pane {
+  position: relative;  
+  width: 100%;
+  display: none;       
+}
+
+.tab-pane.active {
+  display: block;      
+}
+
+.team{
+  background-color: #fff;
+  padding-bottom: 5rem;
+}
+
+.team-tital{
+  width: 100%;
+  margin-top: 3rem;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.team h2{
+  font-weight: bold;
+}
+.t-card{
+  background-color: #fff;
+  margin-top: 3rem;
+  width: 59vh;
+  border: 1px solid rgba(0, 0, 0, 0.137);
+  border-radius: 5px;
+}
+.t-card img{
+width: 59vh;
+position: relative;
+right: 13px;
+}
+.card--body{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.card--body h5{
+  font-weight: bold;
+  margin-top: 2rem;
+}
+.card--body p{
+  font-size: 13px;
+  color: #0000005b;
+}
+.team-icon i{
+  font-size: 25px;
+  padding: 5px;
+  color: #0000005b;
+  cursor: pointer;
+}
+.team-icon i:hover{
+  color: #5cb874;
+}
+
+.Contact{
+  margin:3rem ;
+  display: inline-block;
+  
+}
+
+.Contact-tital{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 2rem;
+}
+
+.Contact-tital h3{
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: -5px;
+}
+.contact-detail{
+  width: 100%;
+  float: left;
+}
+
+.contact-addres{
+  background-color: #ffffff;
+  width: 40%;
+  margin-right: 2%;
+  float: left;
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.contact-form{
+  background-color: #ffffff;
+  width: 58%;
+  float: left;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+}
+.contact-icon{
+  display: inline-block;
+}
+
+.c-a:hover{
+  .contact-icon i{
+    background-color: #0085099d;
+    color: white;
+  }
+}
+.contact-icon i{
+  transition: all 0.4s ease;
+  font-size: 20px;
+  background-color: #25a4473f;
+  padding: 10px;
+  border-radius: 50%;
+  color: #25a447;
+}
+.contact-text{
+  display: inline-block;
+  margin-left: 15px;
+  margin: 0 0 10px 15px;
+  position: relative;
+  top: 9px;
+}
+.contact-text h5{
+  margin-bottom: -2px;
+}
+.contact-text p{
+  color: #00000058;
+  font-size: 14px;
+}
+.contact-form{
+  height: 31.6rem;
+}
+.footer-icon i{
+  font-size: 20px;
+  width: 2.5rem;
+  padding: 10px;
+  background-color: #000000;
+  border: 1px white solid;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.footer-icon i:hover{
+  color: #2dc997;
+  border-color: #25a447;
+}
+.About p{
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.927);
+}
+.Useful p{
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.927);
+}
+.Our P{
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.927);
+}
+.Contact p{
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.473);
+}
+.footer{
+  background-color: #000000;
+}
+.Green{
+  background-color: #54545426;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 20px;
+  padding-top: 10px;
+}
